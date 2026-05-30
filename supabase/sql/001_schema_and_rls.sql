@@ -7,7 +7,7 @@ create table if not exists public.profiles (
   id uuid primary key default gen_random_uuid(),
   user_id uuid not null unique references auth.users(id) on delete cascade,
   full_name text,
-  linkedin_url text not null default 'https://www.linkedin.com/in/ahmed-mohamed-a63a1a230/',
+  linkedin_url text not null default 'https://www.linkedin.com/in/',
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now()
 );
